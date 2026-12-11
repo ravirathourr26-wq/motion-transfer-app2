@@ -25,7 +25,6 @@ def make_video(photo, video, prompt):
         negative_prompt=NEG,
         api_name="/generate_video",
     )
-    # नतीजा dict होता है: {"video": path, "subtitles": ...}
     if isinstance(result, dict):
         return result.get("video")
     return result
